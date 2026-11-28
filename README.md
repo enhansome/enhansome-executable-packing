@@ -29,7 +29,7 @@
 ### Documentation
 
 * :earth\_americas: [Awesome LLVM security](https://github.com/gmh5225/awesome-llvm-security) ⭐ 895 | 🐛 0 | 📅 2026-10-01
-* :earth\_americas: [Mach-O file format reference](https://github.com/aidansteele/osx-abi-macho-file-format-reference) ⭐ 883 | 🐛 2 | 📅 2024-10-13
+* :earth\_americas: [Mach-O file format reference](https://github.com/aidansteele/osx-abi-macho-file-format-reference) ⭐ 884 | 🐛 2 | 📅 2024-10-13
 * :earth\_americas: [OllyDbg OEP finder scripts](https://github.com/dubuqingfeng/ollydbg-script) ⚠️ Archived
 * :pushpin: [Writing a simple PE packer in detail](https://github.com/levanvn/Packer_Simple-1) ⭐ 16 | 🐛 0 | 🌐 C++ | 📅 2019-03-08
 * :pushpin: [Packer detection tool evaluation](https://github.com/FFRI/PackerDetectionToolEvaluation) ⭐ 14 | 🐛 0 | 🌐 Python | 📅 2021-03-24
@@ -460,7 +460,7 @@
 
 ## :bookmark\_tabs: Datasets
 
-* [theZoo](https://github.com/ytisf/theZoo) ⭐ 13,614 | 🐛 89 | 🌐 Python | 📅 2026-09-14 - Project created to make the possibility of malware analysis open and available to the public.
+* [theZoo](https://github.com/ytisf/theZoo) ⭐ 13,615 | 🐛 89 | 🌐 Python | 📅 2026-09-14 - Project created to make the possibility of malware analysis open and available to the public.
 * [Malware Archive](https://github.com/jstrosch/malware-samples) ⭐ 1,696 | 🐛 1 | 🌐 HTML | 📅 2024-01-13 - Malware samples, analysis exercises and other interesting resources.
 * [Ember](https://github.com/elastic/ember) ⚠️ Archived - Collection of features from PE files that serve as a benchmark dataset for researchers.
 * [SOREL](https://github.com/sophos-ai/SOREL-20M) ⭐ 713 | 🐛 14 | 🌐 Python | 📅 2021-04-07 - Sophos-ReversingLabs 20 Million dataset.
@@ -505,7 +505,7 @@
 ### After 2010
 
 * [ConfuserEx](https://github.com/mkaring/ConfuserEx) ⭐ 2,915 | 🐛 103 | 🌐 C# | 📅 2024-06-07 - An open-source, free protector for .NET applications.
-* [PEzor](https://github.com/phra/PEzor) ⭐ 2,151 | 🐛 9 | 🌐 C | 📅 2024-02-03 - Open-Source Shellcode & PE Packer.
+* [PEzor](https://github.com/phra/PEzor) ⭐ 2,152 | 🐛 9 | 🌐 C | 📅 2024-02-03 - Open-Source Shellcode & PE Packer.
 * [Amber](https://github.com/EgeBalci/amber/releases) ⭐ 1,453 | 🐛 5 | 🌐 Go | 📅 2024-02-22 - Position-independent(reflective) PE loader that enables in-memory execution of native PE files(EXE, DLL, SYS).
 * [Crinkler](https://github.com/runestubbe/Crinkler) ⭐ 1,308 | 🐛 7 | 🌐 C++ | 📅 2026-08-05 - Compressing linker for Windows, specifically targeted towards executables with a size of just a few kilobytes.
 * [ProtectMyTooling](https://github.com/mgeeky/ProtectMyTooling) ⭐ 1,109 | 🐛 4 | 🌐 PowerShell | 📅 2025-10-14 - Multi-Packer wrapper letting us daisy-chain various packers, obfuscators and other Red Team oriented weaponry.
@@ -540,14 +540,14 @@
 * [Woody Wood Packer](https://github.com/Jibus22/woody_woodpacker) ⭐ 25 | 🐛 0 | 🌐 C | 📅 2022-09-11 - ELF packer - encrypt and inject self-decryption code into executable ELF binary target.
 * [Ward](https://github.com/ex0dus-0x/ward) ⭐ 24 | 🐛 1 | 🌐 Go | 📅 2023-08-16 - Simple implementation of an ELF packer that creates stealthy droppers for loading malicious ELFs in-memory.
 * [Backpack](https://github.com/Enelg52/Backpack) ⭐ 18 | 🐛 0 | 🌐 Go | 📅 2022-05-01
+* [LZPACK](https://github.com/johnsonjh/lzpack) ⭐ 13 | 🐛 0 | 🌐 C | 📅 2026-09-21 - PopCom!-compatible CP/M-80 executable compressor in ANSI C, runs on 48K CP/M-80, CP/M-86, MS-DOS, UNIX, and other platforms.
 * [xorPacker](https://github.com/nqntmqmqmb/xorPacker) ⭐ 13 | 🐛 0 | 🌐 C# | 📅 2020-08-10 - Simple packer working with all PE files which cipher your exe with a XOR implementation.
-* [LZPACK](https://github.com/johnsonjh/lzpack) ⭐ 12 | 🐛 0 | 🌐 C | 📅 2026-09-21 - PopCom!-compatible CP/M-80 executable compressor in ANSI C, runs on 48K CP/M-80, CP/M-86, MS-DOS, UNIX, and other platforms.
 * [XyrisPack](https://github.com/01Xyris/XyrisPack) ⭐ 12 | 🐛 0 | 🌐 Assembly | 📅 2024-11-18
 * [PE-Toy](https://github.com/r0ngwe1/petoy) ⭐ 10 | 🐛 1 | 🌐 Assembly | 📅 2016-12-26 - A PE file packer.
 * [pocrypt](https://github.com/picoflamingo/pocrypt) ⭐ 10 | 🐛 0 | 🌐 C | 📅 2017-12-14 - Naive Proof of Concept Crypter for GNU/Linux ELF64.
+* [zELF](https://github.com/seb3773/zelf) ⭐ 10 | 🐛 0 | 🌐 C | 📅 2026-01-30 - A modular ELF64 packer for Linux x86\_64 featuring 22 compression codecs, ML-based codec selection, and support for both static and PIE binaries.
 * [Pakr](https://github.com/iangcarroll/pakr) ⚠️ Archived - In-memory packer for macOS Mach-O bundles.
 * [Simple-PE32-Packer](https://github.com/z3r0d4y5/Simple-PE32-Packer) ⭐ 9 | 🐛 0 | 🌐 C++ | 📅 2018-09-03 - Simple PE32 Packer with aPLib compression library.
-* [zELF](https://github.com/seb3773/zelf) ⭐ 9 | 🐛 0 | 🌐 C | 📅 2026-01-30 - A modular ELF64 packer for Linux x86\_64 featuring 22 compression codecs, ML-based codec selection, and support for both static and PIE binaries.
 * [Alienyze](https://alienyze.com) - Advanced software protection and security for Windows 32-bit executables.
 * [Alternate EXE Packer](https://www.alternate-tools.com/pages/c_exepacker.php) - Compression tool for executable files (type EXE) or DLL's relying on UPX 3.96.
 * [Andromeda](https://blog.morphisec.com/andromeda-tactics-analyzed) - Custom packer used in malware campaigns using RunPE techniques for evading AV mitigation methods.
@@ -709,26 +709,26 @@
 
 ## :wrench: Tools
 
-* [Angr](https://github.com/angr/angr) ⭐ 9,426 | 🐛 828 | 🌐 Python | 📅 2026-11-27 - Platform-agnostic binary analysis framework.
-* [RetDec](https://github.com/avast/retdec) ⭐ 8,676 | 🐛 459 | 🌐 C++ | 📅 2026-05-26 - Retargetable machine-code decompiler based on LLVM.
+* [Angr](https://github.com/angr/angr) ⭐ 9,436 | 🐛 827 | 🌐 Python | 📅 2026-11-28 - Platform-agnostic binary analysis framework.
+* [RetDec](https://github.com/avast/retdec) ⭐ 8,675 | 🐛 459 | 🌐 C++ | 📅 2026-05-26 - Retargetable machine-code decompiler based on LLVM.
 * [de4dot](https://github.com/0xd4d/de4dot) ⚠️ Archived - .NET deobfuscator and unpacker.
-* [Capa](https://github.com/mandiant/capa) ⭐ 6,366 | 🐛 331 | 🌐 Python | 📅 2026-11-25 - Open-source tool to identify capabilities in PE, ELF or .NET executable files.
+* [Capa](https://github.com/mandiant/capa) ⭐ 6,370 | 🐛 331 | 🌐 Python | 📅 2026-11-25 - Open-source tool to identify capabilities in PE, ELF or .NET executable files.
 * [LIEF](https://github.com/lief-project/LIEF) ⭐ 5,683 | 🐛 34 | 🌐 C++ | 📅 2026-11-17 - Library to Instrument Executable Formats ; Python package for parsing PE, ELF, Mach-O and DEX formats, modifying and rebuilding executables.
-* [Triton](https://github.com/jonathansalwan/Triton) ⭐ 4,386 | 🐛 48 | 🌐 C++ | 📅 2026-11-11 - Dynamic binary analysis library.
-* [DIE](https://github.com/horsicq/DIE-engine/releases) ⭐ 3,385 | 🐛 18 | 🌐 C++ | 📅 2026-11-27 - Detect It Easy ; Program for determining types of files.
+* [Triton](https://github.com/jonathansalwan/Triton) ⭐ 4,387 | 🐛 48 | 🌐 C++ | 📅 2026-11-11 - Dynamic binary analysis library.
+* [DIE](https://github.com/horsicq/DIE-engine/releases) ⭐ 3,388 | 🐛 18 | 🌐 C++ | 📅 2026-11-28 - Detect It Easy ; Program for determining types of files.
 * [PANDA](https://github.com/panda-re/panda) ⭐ 2,801 | 🐛 97 | 🌐 C | 📅 2026-11-11 - Platform for Architecture-Neutral Dynamic Analysis.
+* [Reko](https://github.com/uxmal/reko) ⭐ 2,645 | 🐛 166 | 🌐 C# | 📅 2026-11-23 - Free decompiler for machine code binaries.
 * [APKiD](https://github.com/rednaga/APKiD) ⭐ 2,643 | 🐛 86 | 🌐 YARA | 📅 2026-10-21 - Android application Identifier for packers, protectors, obfuscators and oddities - PEiD for Android.
-* [Reko](https://github.com/uxmal/reko) ⭐ 2,643 | 🐛 166 | 🌐 C# | 📅 2026-11-23 - Free decompiler for machine code binaries.
-* [Pefile](https://github.com/erocarrera/pefile) ⭐ 2,091 | 🐛 59 | 🌐 Python | 📅 2026-11-27 - Multi-platform Python module to parse and work with Portable Executable files.
-* [yarGen](https://github.com/Neo23x0/yarGen) ⭐ 1,828 | 🐛 14 | 🌐 Python | 📅 2026-01-10 - Generator for YARA rules - The main principle is the creation of yara rules from strings found in malware files while removing all strings that also appear in goodware files.
+* [Pefile](https://github.com/erocarrera/pefile) ⭐ 2,092 | 🐛 60 | 🌐 Python | 📅 2026-11-27 - Multi-platform Python module to parse and work with Portable Executable files.
+* [yarGen](https://github.com/Neo23x0/yarGen) ⭐ 1,828 | 🐛 15 | 🌐 Python | 📅 2026-01-10 - Generator for YARA rules - The main principle is the creation of yara rules from strings found in malware files while removing all strings that also appear in goodware files.
 * [de4js](https://github.com/lelinhtinh/de4js) ⚠️ Archived - JavaScript Deobfuscator and Unpacker.
 * [.NET Deobfuscator](https://github.com/NotPrab/.NET-Deobfuscator) ⭐ 1,532 | 🐛 1 | 📅 2025-02-01 - List of .NET Deobfuscators and Unpackers.
 * [PETools](https://github.com/petoolse/petools) ⭐ 1,210 | 🐛 11 | 📅 2025-10-21 - Old-school reverse engineering tool (with a long history since 2002) for manipulating PE files.
 * [Android Unpacker](https://github.com/strazzere/android-unpacker) ⭐ 1,185 | 🐛 0 | 🌐 C | 📅 2020-01-20 - Presented at Defcon 22: Android Hacker Protection Level 0.
-* [IDR](https://github.com/crypto2011/IDR) ⭐ 1,177 | 🐛 46 | 🌐 C++ | 📅 2023-08-09 - Interactive Delphi Reconstructor.
+* [IDR](https://github.com/crypto2011/IDR) ⭐ 1,178 | 🐛 46 | 🌐 C++ | 📅 2023-08-09 - Interactive Delphi Reconstructor.
 * [EXEInfo-PE](https://github.com/ExeinfoASL/ASL) ⭐ 1,165 | 🐛 8 | 📅 2026-09-11 - Fast detector for executable PE files.
 * [Manalyze](https://github.com/JusticeRage/Manalyze) ⭐ 1,155 | 🐛 6 | 🌐 YARA | 📅 2026-08-29 - Robust parser for PE files with a flexible plugin architecture which allows users to statically analyze files in-depth.
-* [Winbindex](https://github.com/m417z/winbindex) ⭐ 923 | 🐛 16 | 🌐 Python | 📅 2026-11-23 - An index of Windows binaries, including download links for executables such as EXE, DLL and SYS files.
+* [Winbindex](https://github.com/m417z/winbindex) ⭐ 924 | 🐛 16 | 🌐 Python | 📅 2026-11-23 - An index of Windows binaries, including download links for executables such as EXE, DLL and SYS files.
 * [MalUnpack](https://github.com/hasherezade/mal_unpack) ⭐ 847 | 🐛 2 | 🌐 C | 📅 2026-11-08 - Dynamic unpacker based on PE-sieve.
 * [PEPack](https://github.com/mentebinaria/readpe) ⭐ 793 | 🐛 21 | 🌐 C | 📅 2026-08-25 - PE file packer detection tool, part of the Unix package "pev".
 * [Unipacker](https://github.com/unipacker/unipacker) ⭐ 785 | 🐛 30 | 🌐 Python | 📅 2025-08-18 - Automatic and platform-independent unpacker for Windows binaries based on emulation.
@@ -758,8 +758,8 @@
 * [PEiD (yara)](https://github.com/K-atc/PEiD) ⭐ 17 | 🐛 2 | 🌐 Go | 📅 2017-01-06 - Yet another implementation of PEiD with yara.
 * [PolyUnpack](https://github.com/PlatonovIvan/PolyUnpack) ⭐ 13 | 🐛 1 | 🌐 C++ | 📅 2012-05-01 - Implemention attempt of the general approach for extracting the original hidden code of PE files without any heuristic assumptions.
 * [PackID](https://github.com/mesaleh/PackiD) ⭐ 12 | 🐛 0 | 🌐 C++ | 📅 2016-03-06 - Packer identification multiplatform tool/library using the same database syntax as PEiD.
+* [XVolkolak](https://github.com/horsicq/XVolkolak) ⭐ 12 | 🐛 0 | 🌐 C++ | 📅 2026-11-28 - Qt/CMake emulator-unpacker project with a GUI and a console application.
 * [Oedipus](https://github.com/tum-i4/Oedipus) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2016-07-25 - A Python framework that uses machine learning algorithms to implement the metadata recovery attack against obfuscated programs.
-* [XVolkolak](https://github.com/horsicq/XVolkolak) ⭐ 11 | 🐛 0 | 🌐 C++ | 📅 2026-11-27 - Qt/CMake emulator-unpacker project with a GUI and a console application.
 * [OllyDbg Scripts](https://github.com/xshows/ollydbg-script) ⭐ 10 | 🐛 0 | 🌐 Batchfile | 📅 2018-04-27 - Collection of OllyDbg scripts for unpacking many different packers.
 * [PyPeid](https://github.com/FFRI/pypeid) ⭐ 6 | 🐛 2 | 🌐 Python | 📅 2024-06-17 - Yet another implementation of PEiD with yara-python.
 * [DSFF](https://github.com/packing-box/python-dsff) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-10-27 - DataSet File Format for exchanging datasets and converting to ARFF (for use with Weka), CSV or Packing-Box's dataset structure.

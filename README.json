@@ -59,7 +59,7 @@
                 "open_issues": 2,
                 "owner": "aidansteele",
                 "repo": "osx-abi-macho-file-format-reference",
-                "stars": 883,
+                "stars": 884,
                 "topics": [
                   "abi",
                   "apple",
@@ -165,7 +165,7 @@
             "open_issues": 89,
             "owner": "ytisf",
             "repo": "theZoo",
-            "stars": 13614,
+            "stars": 13615,
             "topics": [
               "malware",
               "malware-analysis",
@@ -527,7 +527,7 @@
                 "open_issues": 9,
                 "owner": "phra",
                 "repo": "PEzor",
-                "stars": 2151,
+                "stars": 2152,
                 "topics": [
                   "antivirus-evasion",
                   "hacktoberfest",
@@ -1390,6 +1390,43 @@
             },
             {
               "node_type": "item",
+              "title": "LZPACK",
+              "description": "PopCom!-compatible CP/M-80 executable compressor in ANSI C, runs on 48K CP/M-80, CP/M-86, MS-DOS, UNIX, and other platforms.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "LZPACK - CP/M-80 (8080 and Z80) executable compressor in ANSI C89",
+                "homepage": "https://github.com/johnsonjh/lzpack",
+                "id": 1249360103,
+                "language": "C",
+                "license": "MIT-0",
+                "last_commit": "2026-09-21T19:25:55Z",
+                "open_issues": 0,
+                "owner": "johnsonjh",
+                "repo": "lzpack",
+                "stars": 13,
+                "topics": [
+                  "8080",
+                  "ansi-c",
+                  "c89",
+                  "compression",
+                  "compressor",
+                  "cpm",
+                  "cpm80",
+                  "cpm86",
+                  "executable-compressor",
+                  "executable-packing",
+                  "lzpack",
+                  "packer",
+                  "popcom",
+                  "stubasm",
+                  "z80"
+                ]
+              },
+              "first_seen": "2026-08-29T00:56:28.356Z"
+            },
+            {
+              "node_type": "item",
               "title": "xorPacker",
               "description": "Simple packer working with all PE files which cipher your exe with a XOR implementation.",
               "children": [],
@@ -1410,43 +1447,6 @@
                   "encryption",
                   "packer",
                   "xor"
-                ]
-              },
-              "first_seen": "2026-08-29T00:56:28.356Z"
-            },
-            {
-              "node_type": "item",
-              "title": "LZPACK",
-              "description": "PopCom!-compatible CP/M-80 executable compressor in ANSI C, runs on 48K CP/M-80, CP/M-86, MS-DOS, UNIX, and other platforms.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "LZPACK - CP/M-80 (8080 and Z80) executable compressor in ANSI C89",
-                "homepage": "https://github.com/johnsonjh/lzpack",
-                "id": 1249360103,
-                "language": "C",
-                "license": "MIT-0",
-                "last_commit": "2026-09-21T19:25:55Z",
-                "open_issues": 0,
-                "owner": "johnsonjh",
-                "repo": "lzpack",
-                "stars": 12,
-                "topics": [
-                  "8080",
-                  "ansi-c",
-                  "c89",
-                  "compression",
-                  "compressor",
-                  "cpm",
-                  "cpm80",
-                  "cpm86",
-                  "executable-compressor",
-                  "executable-packing",
-                  "lzpack",
-                  "packer",
-                  "popcom",
-                  "stubasm",
-                  "z80"
                 ]
               },
               "first_seen": "2026-08-29T00:56:28.356Z"
@@ -1516,6 +1516,27 @@
             },
             {
               "node_type": "item",
+              "title": "zELF",
+              "description": "A modular ELF64 packer for Linux x86_64 featuring 22 compression codecs, ML-based codec selection, and support for both static and PIE binaries.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "ELF binary packer",
+                "homepage": null,
+                "id": 1114808800,
+                "language": "C",
+                "license": "GPL-3.0",
+                "last_commit": "2026-01-30T01:27:16Z",
+                "open_issues": 0,
+                "owner": "seb3773",
+                "repo": "zelf",
+                "stars": 10,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T00:56:28.356Z"
+            },
+            {
+              "node_type": "item",
               "title": "Pakr",
               "description": "In-memory packer for macOS Mach-O bundles.",
               "children": [],
@@ -1551,27 +1572,6 @@
                 "open_issues": 0,
                 "owner": "z3r0d4y5",
                 "repo": "Simple-PE32-Packer",
-                "stars": 9,
-                "topics": []
-              },
-              "first_seen": "2026-08-29T00:56:28.356Z"
-            },
-            {
-              "node_type": "item",
-              "title": "zELF",
-              "description": "A modular ELF64 packer for Linux x86_64 featuring 22 compression codecs, ML-based codec selection, and support for both static and PIE binaries.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "ELF binary packer",
-                "homepage": null,
-                "id": 1114808800,
-                "language": "C",
-                "license": "GPL-3.0",
-                "last_commit": "2026-01-30T01:27:16Z",
-                "open_issues": 0,
-                "owner": "seb3773",
-                "repo": "zelf",
                 "stars": 9,
                 "topics": []
               },
@@ -1628,11 +1628,11 @@
             "id": 40328394,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-27T23:20:44Z",
-            "open_issues": 828,
+            "last_commit": "2026-11-28T06:46:34Z",
+            "open_issues": 827,
             "owner": "angr",
             "repo": "angr",
-            "stars": 9426,
+            "stars": 9436,
             "topics": [
               "analysis",
               "angr",
@@ -1657,7 +1657,7 @@
             "open_issues": 459,
             "owner": "avast",
             "repo": "retdec",
-            "stars": 8676,
+            "stars": 8675,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -1699,7 +1699,7 @@
             "open_issues": 331,
             "owner": "mandiant",
             "repo": "capa",
-            "stars": 6366,
+            "stars": 6370,
             "topics": [
               "binary-analysis",
               "gsoc-2026",
@@ -1767,7 +1767,7 @@
             "open_issues": 48,
             "owner": "JonathanSalwan",
             "repo": "Triton",
-            "stars": 4386,
+            "stars": 4387,
             "topics": [
               "binary-analysis",
               "binary-translation",
@@ -1796,11 +1796,11 @@
             "id": 25164176,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-27T15:13:59Z",
+            "last_commit": "2026-11-28T16:43:43Z",
             "open_issues": 18,
             "owner": "horsicq",
             "repo": "DIE-engine",
-            "stars": 3385,
+            "stars": 3388,
             "topics": [
               "binary-analysis",
               "disassembler",
@@ -1846,6 +1846,41 @@
         },
         {
           "node_type": "item",
+          "title": "Reko",
+          "description": "Free decompiler for machine code binaries.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Reko is a binary decompiler.",
+            "homepage": "https://uxmal.github.io/reko",
+            "id": 39718308,
+            "language": "C#",
+            "license": "GPL-2.0",
+            "last_commit": "2026-11-23T18:44:47Z",
+            "open_issues": 166,
+            "owner": "uxmal",
+            "repo": "reko",
+            "stars": 2645,
+            "topics": [
+              "aarch64",
+              "arm",
+              "decompile",
+              "decompiler",
+              "decompiler-engine",
+              "disassemble",
+              "disassembler",
+              "dotnet",
+              "m68k",
+              "reverse-engineering",
+              "risc-v",
+              "x86",
+              "x86-64"
+            ]
+          },
+          "first_seen": "2026-08-29T00:56:28.356Z"
+        },
+        {
+          "node_type": "item",
           "title": "APKiD",
           "description": "Android application Identifier for packers, protectors, obfuscators and oddities - PEiD for Android.",
           "children": [],
@@ -1882,41 +1917,6 @@
         },
         {
           "node_type": "item",
-          "title": "Reko",
-          "description": "Free decompiler for machine code binaries.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Reko is a binary decompiler.",
-            "homepage": "https://uxmal.github.io/reko",
-            "id": 39718308,
-            "language": "C#",
-            "license": "GPL-2.0",
-            "last_commit": "2026-11-23T18:44:47Z",
-            "open_issues": 166,
-            "owner": "uxmal",
-            "repo": "reko",
-            "stars": 2643,
-            "topics": [
-              "aarch64",
-              "arm",
-              "decompile",
-              "decompiler",
-              "decompiler-engine",
-              "disassemble",
-              "disassembler",
-              "dotnet",
-              "m68k",
-              "reverse-engineering",
-              "risc-v",
-              "x86",
-              "x86-64"
-            ]
-          },
-          "first_seen": "2026-08-29T00:56:28.356Z"
-        },
-        {
-          "node_type": "item",
           "title": "Pefile",
           "description": "Multi-platform Python module to parse and work with Portable Executable files.",
           "children": [],
@@ -1928,10 +1928,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-27T13:56:45Z",
-            "open_issues": 59,
+            "open_issues": 60,
             "owner": "erocarrera",
             "repo": "pefile",
-            "stars": 2091,
+            "stars": 2092,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -1949,7 +1949,7 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-01-10T15:02:41Z",
-            "open_issues": 14,
+            "open_issues": 15,
             "owner": "Neo23x0",
             "repo": "yarGen",
             "stars": 1828,
@@ -2096,7 +2096,7 @@
             "open_issues": 46,
             "owner": "crypto2011",
             "repo": "IDR",
-            "stars": 1177,
+            "stars": 1178,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -2167,7 +2167,7 @@
             "open_issues": 16,
             "owner": "m417z",
             "repo": "winbindex",
-            "stars": 923,
+            "stars": 924,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -2923,6 +2923,27 @@
         },
         {
           "node_type": "item",
+          "title": "XVolkolak",
+          "description": "Qt/CMake emulator-unpacker project with a GUI and a console application.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "XVolkolak an unpacker emulator",
+            "homepage": null,
+            "id": 1323200485,
+            "language": "C++",
+            "license": "MIT",
+            "last_commit": "2026-11-28T17:17:34Z",
+            "open_issues": 0,
+            "owner": "horsicq",
+            "repo": "XVolkolak",
+            "stars": 12,
+            "topics": []
+          },
+          "first_seen": "2026-10-10T20:32:29.996Z"
+        },
+        {
+          "node_type": "item",
           "title": "Oedipus",
           "description": "A Python framework that uses machine learning algorithms to implement the metadata recovery attack against obfuscated programs.",
           "children": [],
@@ -2941,27 +2962,6 @@
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
-        },
-        {
-          "node_type": "item",
-          "title": "XVolkolak",
-          "description": "Qt/CMake emulator-unpacker project with a GUI and a console application.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "XVolkolak an unpacker emulator",
-            "homepage": null,
-            "id": 1323200485,
-            "language": "C++",
-            "license": "MIT",
-            "last_commit": "2026-11-27T15:07:33Z",
-            "open_issues": 0,
-            "owner": "horsicq",
-            "repo": "XVolkolak",
-            "stars": 11,
-            "topics": []
-          },
-          "first_seen": "2026-10-10T20:32:29.996Z"
         },
         {
           "node_type": "item",
@@ -3114,7 +3114,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:27:16.816Z",
+    "last_updated": "2026-11-28T22:43:20.381Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources related to executable packing",
