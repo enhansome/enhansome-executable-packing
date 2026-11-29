@@ -165,7 +165,7 @@
             "open_issues": 89,
             "owner": "ytisf",
             "repo": "theZoo",
-            "stars": 13615,
+            "stars": 13616,
             "topics": [
               "malware",
               "malware-analysis",
@@ -584,7 +584,7 @@
                 "open_issues": 7,
                 "owner": "runestubbe",
                 "repo": "Crinkler",
-                "stars": 1308,
+                "stars": 1309,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:56:28.356Z"
@@ -766,7 +766,7 @@
                 "open_issues": 1,
                 "owner": "guitmz",
                 "repo": "ezuri",
-                "stars": 279,
+                "stars": 280,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:56:28.356Z"
@@ -1628,11 +1628,11 @@
             "id": 40328394,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-28T06:46:34Z",
+            "last_commit": "2026-11-29T22:04:55Z",
             "open_issues": 827,
             "owner": "angr",
             "repo": "angr",
-            "stars": 9436,
+            "stars": 9441,
             "topics": [
               "analysis",
               "angr",
@@ -1657,7 +1657,7 @@
             "open_issues": 459,
             "owner": "avast",
             "repo": "retdec",
-            "stars": 8675,
+            "stars": 8674,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -1699,7 +1699,7 @@
             "open_issues": 331,
             "owner": "mandiant",
             "repo": "capa",
-            "stars": 6370,
+            "stars": 6374,
             "topics": [
               "binary-analysis",
               "gsoc-2026",
@@ -1726,7 +1726,7 @@
             "open_issues": 34,
             "owner": "lief-project",
             "repo": "LIEF",
-            "stars": 5683,
+            "stars": 5685,
             "topics": [
               "android",
               "art",
@@ -1796,11 +1796,11 @@
             "id": 25164176,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:43:43Z",
+            "last_commit": "2026-11-29T13:39:19Z",
             "open_issues": 18,
             "owner": "horsicq",
             "repo": "DIE-engine",
-            "stars": 3388,
+            "stars": 3390,
             "topics": [
               "binary-analysis",
               "disassembler",
@@ -1927,8 +1927,8 @@
             "id": 33870982,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T13:56:45Z",
-            "open_issues": 60,
+            "last_commit": "2026-11-29T20:53:20Z",
+            "open_issues": 54,
             "owner": "erocarrera",
             "repo": "pefile",
             "stars": 2092,
@@ -2096,7 +2096,7 @@
             "open_issues": 46,
             "owner": "crypto2011",
             "repo": "IDR",
-            "stars": 1178,
+            "stars": 1179,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -2117,7 +2117,7 @@
             "open_issues": 8,
             "owner": "ExeinfoASL",
             "repo": "ASL",
-            "stars": 1165,
+            "stars": 1166,
             "topics": [
               "detector",
               "exeinfo"
@@ -2188,7 +2188,7 @@
             "open_issues": 2,
             "owner": "hasherezade",
             "repo": "mal_unpack",
-            "stars": 847,
+            "stars": 848,
             "topics": [
               "libpeconv",
               "malware-analysis",
@@ -2322,7 +2322,7 @@
             "open_issues": 26,
             "owner": "guelfoweb",
             "repo": "peframe",
-            "stars": 627,
+            "stars": 626,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -2364,7 +2364,7 @@
             "open_issues": 4,
             "owner": "malicialab",
             "repo": "avclass",
-            "stars": 491,
+            "stars": 492,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -2923,27 +2923,6 @@
         },
         {
           "node_type": "item",
-          "title": "XVolkolak",
-          "description": "Qt/CMake emulator-unpacker project with a GUI and a console application.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "XVolkolak an unpacker emulator",
-            "homepage": null,
-            "id": 1323200485,
-            "language": "C++",
-            "license": "MIT",
-            "last_commit": "2026-11-28T17:17:34Z",
-            "open_issues": 0,
-            "owner": "horsicq",
-            "repo": "XVolkolak",
-            "stars": 12,
-            "topics": []
-          },
-          "first_seen": "2026-10-10T20:32:29.996Z"
-        },
-        {
-          "node_type": "item",
           "title": "Oedipus",
           "description": "A Python framework that uses machine learning algorithms to implement the metadata recovery attack against obfuscated programs.",
           "children": [],
@@ -2962,6 +2941,27 @@
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
+        },
+        {
+          "node_type": "item",
+          "title": "XVolkolak",
+          "description": "Qt/CMake emulator-unpacker project with a GUI and a console application.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "XVolkolak an unpacker emulator",
+            "homepage": null,
+            "id": 1323200485,
+            "language": "C++",
+            "license": "MIT",
+            "last_commit": "2026-11-29T13:56:48Z",
+            "open_issues": 0,
+            "owner": "horsicq",
+            "repo": "XVolkolak",
+            "stars": 11,
+            "topics": []
+          },
+          "first_seen": "2026-10-10T20:32:29.996Z"
         },
         {
           "node_type": "item",
@@ -3114,7 +3114,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:43:20.381Z",
+    "last_updated": "2026-11-29T23:03:14.795Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources related to executable packing",
@@ -3122,11 +3122,11 @@
       "id": 432715698,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-10-10T12:49:13Z",
-      "open_issues": 1,
+      "last_commit": "2026-11-29T08:32:20Z",
+      "open_issues": 0,
       "owner": "packing-box",
       "repo": "awesome-executable-packing",
-      "stars": 1646,
+      "stars": 1648,
       "topics": [
         "awesome",
         "awesome-list",
@@ -3144,7 +3144,7 @@
         "security"
       ]
     },
-    "original_repository_sha": "9e41a9b10b45535c1278259129ec8eaf287b8a42",
+    "original_repository_sha": "684eeb68fe1ba3b16ee5bb0dd2c01c5b0c8901b9",
     "enhanced_repository": "enhansome/enhansome-executable-packing",
     "enhanced_repository_description": null,
     "title": "Awesome Executable Packing with stars"
