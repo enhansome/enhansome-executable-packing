@@ -21,7 +21,7 @@
                 "open_issues": 0,
                 "owner": "gmh5225",
                 "repo": "awesome-llvm-security",
-                "stars": 895,
+                "stars": 896,
                 "topics": [
                   "awesome",
                   "c",
@@ -165,7 +165,7 @@
             "open_issues": 89,
             "owner": "ytisf",
             "repo": "theZoo",
-            "stars": 13620,
+            "stars": 13622,
             "topics": [
               "malware",
               "malware-analysis",
@@ -506,7 +506,7 @@
                 "open_issues": 103,
                 "owner": "mkaring",
                 "repo": "ConfuserEx",
-                "stars": 2915,
+                "stars": 2916,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:56:28.356Z"
@@ -527,7 +527,7 @@
                 "open_issues": 9,
                 "owner": "phra",
                 "repo": "PEzor",
-                "stars": 2152,
+                "stars": 2153,
                 "topics": [
                   "antivirus-evasion",
                   "hacktoberfest",
@@ -584,7 +584,7 @@
                 "open_issues": 7,
                 "owner": "runestubbe",
                 "repo": "Crinkler",
-                "stars": 1309,
+                "stars": 1310,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:56:28.356Z"
@@ -787,7 +787,7 @@
                 "open_issues": 0,
                 "owner": "DosX-dev",
                 "repo": "ASM-Guard",
-                "stars": 273,
+                "stars": 274,
                 "topics": [
                   "32-bit",
                   "64-bit",
@@ -940,7 +940,7 @@
                 "open_issues": 6,
                 "owner": "SilentVoid13",
                 "repo": "Silent_Packer",
-                "stars": 122,
+                "stars": 123,
                 "topics": [
                   "c",
                   "elf-packer",
@@ -1628,11 +1628,11 @@
             "id": 40328394,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-12-01T00:22:47Z",
-            "open_issues": 819,
+            "last_commit": "2026-12-02T10:25:40Z",
+            "open_issues": 815,
             "owner": "angr",
             "repo": "angr",
-            "stars": 9445,
+            "stars": 9451,
             "topics": [
               "analysis",
               "angr",
@@ -1657,7 +1657,7 @@
             "open_issues": 459,
             "owner": "avast",
             "repo": "retdec",
-            "stars": 8675,
+            "stars": 8676,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -1695,11 +1695,11 @@
             "id": 272815213,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T16:57:14Z",
-            "open_issues": 332,
+            "last_commit": "2026-12-02T11:36:58Z",
+            "open_issues": 331,
             "owner": "mandiant",
             "repo": "capa",
-            "stars": 6377,
+            "stars": 6379,
             "topics": [
               "binary-analysis",
               "gsoc-2026",
@@ -1722,11 +1722,11 @@
             "id": 85205851,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-17T14:11:35Z",
-            "open_issues": 34,
+            "last_commit": "2026-12-01T18:57:06Z",
+            "open_issues": 35,
             "owner": "lief-project",
             "repo": "LIEF",
-            "stars": 5685,
+            "stars": 5687,
             "topics": [
               "android",
               "art",
@@ -1767,7 +1767,7 @@
             "open_issues": 48,
             "owner": "JonathanSalwan",
             "repo": "Triton",
-            "stars": 4387,
+            "stars": 4388,
             "topics": [
               "binary-analysis",
               "binary-translation",
@@ -1796,11 +1796,11 @@
             "id": 25164176,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-30T09:37:14Z",
+            "last_commit": "2026-12-02T13:29:27Z",
             "open_issues": 18,
             "owner": "horsicq",
             "repo": "DIE-engine",
-            "stars": 3392,
+            "stars": 3395,
             "topics": [
               "binary-analysis",
               "disassembler",
@@ -1846,6 +1846,42 @@
         },
         {
           "node_type": "item",
+          "title": "APKiD",
+          "description": "Android application Identifier for packers, protectors, obfuscators and oddities - PEiD for Android.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Android Application Identifier for Packers, Protectors, Obfuscators and Oddities - PEiD for Android",
+            "homepage": null,
+            "id": 61825895,
+            "language": "YARA",
+            "license": "NOASSERTION",
+            "last_commit": "2026-10-21T14:17:52Z",
+            "open_issues": 86,
+            "owner": "rednaga",
+            "repo": "APKiD",
+            "stars": 2646,
+            "topics": [
+              "android",
+              "android-protect-apps",
+              "android-protection",
+              "antivirus",
+              "appshielding",
+              "machine-learning",
+              "malware-analysis",
+              "malware-detection",
+              "malware-research",
+              "obfuscation",
+              "packers",
+              "rasp",
+              "yara",
+              "yara-forensics"
+            ]
+          },
+          "first_seen": "2026-08-29T00:56:28.356Z"
+        },
+        {
+          "node_type": "item",
           "title": "Reko",
           "description": "Free decompiler for machine code binaries.",
           "children": [],
@@ -1881,42 +1917,6 @@
         },
         {
           "node_type": "item",
-          "title": "APKiD",
-          "description": "Android application Identifier for packers, protectors, obfuscators and oddities - PEiD for Android.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Android Application Identifier for Packers, Protectors, Obfuscators and Oddities - PEiD for Android",
-            "homepage": null,
-            "id": 61825895,
-            "language": "YARA",
-            "license": "NOASSERTION",
-            "last_commit": "2026-10-21T14:17:52Z",
-            "open_issues": 86,
-            "owner": "rednaga",
-            "repo": "APKiD",
-            "stars": 2643,
-            "topics": [
-              "android",
-              "android-protect-apps",
-              "android-protection",
-              "antivirus",
-              "appshielding",
-              "machine-learning",
-              "malware-analysis",
-              "malware-detection",
-              "malware-research",
-              "obfuscation",
-              "packers",
-              "rasp",
-              "yara",
-              "yara-forensics"
-            ]
-          },
-          "first_seen": "2026-08-29T00:56:28.356Z"
-        },
-        {
-          "node_type": "item",
           "title": "Pefile",
           "description": "Multi-platform Python module to parse and work with Portable Executable files.",
           "children": [],
@@ -1928,7 +1928,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-30T08:47:05Z",
-            "open_issues": 52,
+            "open_issues": 56,
             "owner": "erocarrera",
             "repo": "pefile",
             "stars": 2092,
@@ -2096,7 +2096,7 @@
             "open_issues": 46,
             "owner": "crypto2011",
             "repo": "IDR",
-            "stars": 1179,
+            "stars": 1180,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -2141,7 +2141,7 @@
             "open_issues": 6,
             "owner": "JusticeRage",
             "repo": "Manalyze",
-            "stars": 1155,
+            "stars": 1156,
             "topics": [
               "analysis",
               "malware",
@@ -2163,11 +2163,11 @@
             "id": 279035005,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-23T19:52:56Z",
+            "last_commit": "2026-12-01T17:04:44Z",
             "open_issues": 16,
             "owner": "m417z",
             "repo": "winbindex",
-            "stars": 932,
+            "stars": 935,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -2460,7 +2460,7 @@
             "open_issues": 1,
             "owner": "Phat3",
             "repo": "PINdemonium",
-            "stars": 240,
+            "stars": 239,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -2588,7 +2588,7 @@
             "id": 336180501,
             "language": "YARA",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-11T17:16:21Z",
+            "last_commit": "2026-12-01T21:09:43Z",
             "open_issues": 11,
             "owner": "packing-box",
             "repo": "docker-packing-box",
@@ -2627,7 +2627,7 @@
             "open_issues": 0,
             "owner": "crackinglandia",
             "repo": "fuu",
-            "stars": 64,
+            "stars": 65,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -2933,7 +2933,7 @@
             "id": 1323200485,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-30T09:55:36Z",
+            "last_commit": "2026-12-02T14:21:25Z",
             "open_issues": 0,
             "owner": "horsicq",
             "repo": "XVolkolak",
@@ -3114,7 +3114,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:37:31.501Z",
+    "last_updated": "2026-12-02T14:23:22.355Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources related to executable packing",
@@ -3126,7 +3126,7 @@
       "open_issues": 0,
       "owner": "packing-box",
       "repo": "awesome-executable-packing",
-      "stars": 1648,
+      "stars": 1649,
       "topics": [
         "awesome",
         "awesome-list",
