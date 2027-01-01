@@ -17,11 +17,11 @@
                 "id": 446452352,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-10-01T10:11:31Z",
+                "last_commit": "2026-12-30T05:30:48Z",
                 "open_issues": 0,
                 "owner": "gmh5225",
                 "repo": "awesome-llvm-security",
-                "stars": 896,
+                "stars": 903,
                 "topics": [
                   "awesome",
                   "c",
@@ -59,7 +59,7 @@
                 "open_issues": 2,
                 "owner": "aidansteele",
                 "repo": "osx-abi-macho-file-format-reference",
-                "stars": 884,
+                "stars": 887,
                 "topics": [
                   "abi",
                   "apple",
@@ -161,11 +161,11 @@
             "id": 15776012,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-09-14T06:47:21Z",
+            "last_commit": "2026-12-30T06:47:08Z",
             "open_issues": 89,
             "owner": "ytisf",
             "repo": "theZoo",
-            "stars": 13622,
+            "stars": 13684,
             "topics": [
               "malware",
               "malware-analysis",
@@ -224,7 +224,7 @@
             "open_issues": 40,
             "owner": "elastic",
             "repo": "ember",
-            "stars": 1167,
+            "stars": 1165,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -263,10 +263,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2025-08-22T20:16:42Z",
-            "open_issues": 17,
+            "open_issues": 18,
             "owner": "FutureComputing4AI",
             "repo": "EMBER2024",
-            "stars": 176,
+            "stars": 182,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -287,7 +287,7 @@
             "open_issues": 2,
             "owner": "whyisyoung",
             "repo": "BODMAS",
-            "stars": 100,
+            "stars": 101,
             "topics": [
               "malware",
               "malware-dataset",
@@ -506,7 +506,7 @@
                 "open_issues": 103,
                 "owner": "mkaring",
                 "repo": "ConfuserEx",
-                "stars": 2916,
+                "stars": 2920,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:56:28.356Z"
@@ -527,7 +527,7 @@
                 "open_issues": 9,
                 "owner": "phra",
                 "repo": "PEzor",
-                "stars": 2153,
+                "stars": 2157,
                 "topics": [
                   "antivirus-evasion",
                   "hacktoberfest",
@@ -553,7 +553,7 @@
                 "open_issues": 5,
                 "owner": "EgeBalci",
                 "repo": "amber",
-                "stars": 1455,
+                "stars": 1457,
                 "topics": [
                   "amber",
                   "assembly",
@@ -584,7 +584,7 @@
                 "open_issues": 7,
                 "owner": "runestubbe",
                 "repo": "Crinkler",
-                "stars": 1310,
+                "stars": 1312,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:56:28.356Z"
@@ -605,7 +605,7 @@
                 "open_issues": 4,
                 "owner": "mgeeky",
                 "repo": "ProtectMyTooling",
-                "stars": 1109,
+                "stars": 1116,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:56:28.356Z"
@@ -668,7 +668,7 @@
                 "open_issues": 5,
                 "owner": "czs108",
                 "repo": "Windows-PE-Packer",
-                "stars": 369,
+                "stars": 367,
                 "topics": [
                   "pe",
                   "reverse-engineering",
@@ -694,7 +694,7 @@
                 "open_issues": 0,
                 "owner": "DosX-dev",
                 "repo": "Astral-PE",
-                "stars": 358,
+                "stars": 360,
                 "topics": [
                   "cpp",
                   "cs",
@@ -787,7 +787,7 @@
                 "open_issues": 0,
                 "owner": "DosX-dev",
                 "repo": "ASM-Guard",
-                "stars": 274,
+                "stars": 275,
                 "topics": [
                   "32-bit",
                   "64-bit",
@@ -814,27 +814,6 @@
             },
             {
               "node_type": "item",
-              "title": "MidgetPack",
-              "description": "ELF binary packer, such as burneye, upx or other tools.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "midgetpack is a multiplatform secure ELF packer",
-                "homepage": null,
-                "id": 22230619,
-                "language": "C",
-                "license": "NOASSERTION",
-                "last_commit": "2014-07-29T08:41:20Z",
-                "open_issues": 6,
-                "owner": "arisada",
-                "repo": "midgetpack",
-                "stars": 210,
-                "topics": []
-              },
-              "first_seen": "2026-08-29T00:56:28.356Z"
-            },
-            {
-              "node_type": "item",
               "title": "TinyLoad",
               "description": "Simple PE packer for Windows that compresses and encrypts executables with a custom virtual machine into a self-extracting stub.",
               "children": [],
@@ -845,11 +824,11 @@
                 "id": 1183123101,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-08-31T05:01:01Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-28T13:27:03Z",
+                "open_issues": 1,
                 "owner": "iamsopotatoe-coder",
                 "repo": "TinyLoad",
-                "stars": 208,
+                "stars": 215,
                 "topics": [
                   "anti-analysis",
                   "av-edr-bypass",
@@ -876,6 +855,27 @@
             },
             {
               "node_type": "item",
+              "title": "MidgetPack",
+              "description": "ELF binary packer, such as burneye, upx or other tools.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "midgetpack is a multiplatform secure ELF packer",
+                "homepage": null,
+                "id": 22230619,
+                "language": "C",
+                "license": "NOASSERTION",
+                "last_commit": "2014-07-29T08:41:20Z",
+                "open_issues": 6,
+                "owner": "arisada",
+                "repo": "midgetpack",
+                "stars": 210,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T00:56:28.356Z"
+            },
+            {
+              "node_type": "item",
               "title": "Origami",
               "description": "Packer compressing .net assemblies, (ab)using the PE format for data storage.",
               "children": [],
@@ -890,7 +890,7 @@
                 "open_issues": 1,
                 "owner": "dr4k0nia",
                 "repo": "Origami",
-                "stars": 176,
+                "stars": 177,
                 "topics": [
                   "compressor",
                   "csharp",
@@ -919,7 +919,7 @@
                 "open_issues": 1,
                 "owner": "droberson",
                 "repo": "ELFcrypt",
-                "stars": 132,
+                "stars": 134,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:56:28.356Z"
@@ -950,6 +950,38 @@
                 ]
               },
               "first_seen": "2026-08-29T00:56:28.356Z"
+            },
+            {
+              "node_type": "item",
+              "title": "HimitsuShell",
+              "description": "A shell script protector that converts shell scripts into binaries with an embedded interpreter, obfuscation, and anti-debug protections (shc alternative).",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Shell script protector (obfuscation, embedded interpreter, DRM) - invisible to kernel tracing",
+                "homepage": "https://himitsushell.com/",
+                "id": 1169269856,
+                "language": "Shell",
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-08T14:34:49Z",
+                "open_issues": 0,
+                "owner": "HimitsuShell",
+                "repo": "HimitsuShell",
+                "stars": 121,
+                "topics": [
+                  "bash",
+                  "compiler",
+                  "infosec",
+                  "llvm",
+                  "obfuscator",
+                  "packer",
+                  "protect",
+                  "reverse-engineering",
+                  "security",
+                  "shell"
+                ]
+              },
+              "first_seen": "2026-10-10T20:32:29.996Z"
             },
             {
               "node_type": "item",
@@ -992,37 +1024,6 @@
                 "topics": []
               },
               "first_seen": "2026-08-29T00:56:28.356Z"
-            },
-            {
-              "node_type": "item",
-              "title": "HimitsuShell",
-              "description": "A shell script protector that converts shell scripts into binaries with an embedded interpreter, obfuscation, and anti-debug protections (shc alternative).",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "shell script protector (obfuscation, embedded interpreter, DRM) - invisible to kernel tracing",
-                "homepage": "https://himitsushell.com/",
-                "id": 1169269856,
-                "language": "Shell",
-                "license": "NOASSERTION",
-                "last_commit": "2026-11-26T10:28:19Z",
-                "open_issues": 0,
-                "owner": "HimitsuShell",
-                "repo": "HimitsuShell",
-                "stars": 83,
-                "topics": [
-                  "bash",
-                  "compiler",
-                  "llvm",
-                  "obfuscator",
-                  "protection",
-                  "reverse-enginnering",
-                  "security",
-                  "shell",
-                  "shell-script"
-                ]
-              },
-              "first_seen": "2026-10-10T20:32:29.996Z"
             },
             {
               "node_type": "item",
@@ -1195,6 +1196,27 @@
                 "open_issues": 1,
                 "owner": "SamLarenN",
                 "repo": "PePacker",
+                "stars": 50,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T00:56:28.356Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Papaw",
+              "description": "Permissively-licensed packer for ELF executables using LZMA Zstandard or Deflate compression.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A simple, decompressing executable packer",
+                "homepage": null,
+                "id": 169304067,
+                "language": "C",
+                "license": "MIT",
+                "last_commit": "2022-05-16T06:24:58Z",
+                "open_issues": 0,
+                "owner": "dimkr",
+                "repo": "papaw",
                 "stars": 49,
                 "topics": []
               },
@@ -1216,27 +1238,6 @@
                 "open_issues": 0,
                 "owner": "Eronana",
                 "repo": "packer",
-                "stars": 48,
-                "topics": []
-              },
-              "first_seen": "2026-08-29T00:56:28.356Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Papaw",
-              "description": "Permissively-licensed packer for ELF executables using LZMA Zstandard or Deflate compression.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "A simple, decompressing executable packer",
-                "homepage": null,
-                "id": 169304067,
-                "language": "C",
-                "license": "MIT",
-                "last_commit": "2022-05-16T06:24:58Z",
-                "open_issues": 0,
-                "owner": "dimkr",
-                "repo": "papaw",
                 "stars": 48,
                 "topics": []
               },
@@ -1628,11 +1629,11 @@
             "id": 40328394,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-12-02T10:25:40Z",
-            "open_issues": 815,
+            "last_commit": "2027-01-01T21:19:05Z",
+            "open_issues": 885,
             "owner": "angr",
             "repo": "angr",
-            "stars": 9451,
+            "stars": 9584,
             "topics": [
               "analysis",
               "angr",
@@ -1654,10 +1655,10 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-05-26T09:04:25Z",
-            "open_issues": 459,
+            "open_issues": 460,
             "owner": "avast",
             "repo": "retdec",
-            "stars": 8676,
+            "stars": 8693,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -1678,7 +1679,7 @@
             "open_issues": 9,
             "owner": "de4dot",
             "repo": "de4dot",
-            "stars": 7426,
+            "stars": 7412,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -1695,11 +1696,11 @@
             "id": 272815213,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T11:36:58Z",
-            "open_issues": 331,
+            "last_commit": "2026-12-25T07:23:33Z",
+            "open_issues": 407,
             "owner": "mandiant",
             "repo": "capa",
-            "stars": 6379,
+            "stars": 6578,
             "topics": [
               "binary-analysis",
               "gsoc-2026",
@@ -1722,11 +1723,11 @@
             "id": 85205851,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T18:57:06Z",
-            "open_issues": 35,
+            "last_commit": "2026-12-29T23:03:29Z",
+            "open_issues": 19,
             "owner": "lief-project",
             "repo": "LIEF",
-            "stars": 5687,
+            "stars": 5724,
             "topics": [
               "android",
               "art",
@@ -1763,11 +1764,11 @@
             "id": 29811166,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-11T15:52:24Z",
-            "open_issues": 48,
+            "last_commit": "2026-12-29T17:10:38Z",
+            "open_issues": 51,
             "owner": "JonathanSalwan",
             "repo": "Triton",
-            "stars": 4388,
+            "stars": 4419,
             "topics": [
               "binary-analysis",
               "binary-translation",
@@ -1796,11 +1797,11 @@
             "id": 25164176,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-12-02T13:29:27Z",
+            "last_commit": "2027-01-01T19:09:49Z",
             "open_issues": 18,
             "owner": "horsicq",
             "repo": "DIE-engine",
-            "stars": 3395,
+            "stars": 3447,
             "topics": [
               "binary-analysis",
               "disassembler",
@@ -1833,7 +1834,7 @@
             "open_issues": 97,
             "owner": "panda-re",
             "repo": "panda",
-            "stars": 2802,
+            "stars": 2807,
             "topics": [
               "dynamic-analysis",
               "pandare",
@@ -1856,11 +1857,11 @@
             "id": 61825895,
             "language": "YARA",
             "license": "NOASSERTION",
-            "last_commit": "2026-10-21T14:17:52Z",
-            "open_issues": 86,
+            "last_commit": "2026-12-26T18:54:34Z",
+            "open_issues": 82,
             "owner": "rednaga",
             "repo": "APKiD",
-            "stars": 2646,
+            "stars": 2665,
             "topics": [
               "android",
               "android-protect-apps",
@@ -1892,11 +1893,11 @@
             "id": 39718308,
             "language": "C#",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-23T18:44:47Z",
-            "open_issues": 166,
+            "last_commit": "2026-12-19T00:36:31Z",
+            "open_issues": 164,
             "owner": "uxmal",
             "repo": "reko",
-            "stars": 2645,
+            "stars": 2649,
             "topics": [
               "aarch64",
               "arm",
@@ -1927,11 +1928,11 @@
             "id": 33870982,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T08:47:05Z",
-            "open_issues": 56,
+            "last_commit": "2027-01-01T19:51:48Z",
+            "open_issues": 49,
             "owner": "erocarrera",
             "repo": "pefile",
-            "stars": 2092,
+            "stars": 2104,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -1952,7 +1953,7 @@
             "open_issues": 15,
             "owner": "Neo23x0",
             "repo": "yarGen",
-            "stars": 1828,
+            "stars": 1827,
             "topics": [
               "malware",
               "malware-analysis",
@@ -1980,7 +1981,7 @@
             "open_issues": 12,
             "owner": "lelinhtinh",
             "repo": "de4js",
-            "stars": 1582,
+            "stars": 1577,
             "topics": [
               "decode",
               "deobfuscate",
@@ -2035,10 +2036,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2025-10-21T10:10:41Z",
-            "open_issues": 11,
+            "open_issues": 10,
             "owner": "petoolse",
             "repo": "petools",
-            "stars": 1210,
+            "stars": 1211,
             "topics": [
               "analysis",
               "disassembler",
@@ -2049,6 +2050,27 @@
               "rebuilder",
               "resources"
             ]
+          },
+          "first_seen": "2026-08-29T00:56:28.356Z"
+        },
+        {
+          "node_type": "item",
+          "title": "IDR",
+          "description": "Interactive Delphi Reconstructor.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Interactive Delphi Reconstructor",
+            "homepage": null,
+            "id": 51834766,
+            "language": "C++",
+            "license": "MIT",
+            "last_commit": "2023-08-09T17:31:09Z",
+            "open_issues": 46,
+            "owner": "crypto2011",
+            "repo": "IDR",
+            "stars": 1188,
+            "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
         },
@@ -2082,27 +2104,6 @@
         },
         {
           "node_type": "item",
-          "title": "IDR",
-          "description": "Interactive Delphi Reconstructor.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Interactive Delphi Reconstructor",
-            "homepage": null,
-            "id": 51834766,
-            "language": "C++",
-            "license": "MIT",
-            "last_commit": "2023-08-09T17:31:09Z",
-            "open_issues": 46,
-            "owner": "crypto2011",
-            "repo": "IDR",
-            "stars": 1180,
-            "topics": []
-          },
-          "first_seen": "2026-08-29T00:56:28.356Z"
-        },
-        {
-          "node_type": "item",
           "title": "EXEInfo-PE",
           "description": "Fast detector for executable PE files.",
           "children": [],
@@ -2113,7 +2114,7 @@
             "id": 227461313,
             "language": null,
             "license": null,
-            "last_commit": "2026-09-11T18:38:04Z",
+            "last_commit": "2026-12-11T17:07:03Z",
             "open_issues": 8,
             "owner": "ExeinfoASL",
             "repo": "ASL",
@@ -2137,11 +2138,11 @@
             "id": 40815641,
             "language": "YARA",
             "license": "GPL-3.0",
-            "last_commit": "2026-08-29T08:22:25Z",
+            "last_commit": "2026-12-31T09:47:10Z",
             "open_issues": 6,
             "owner": "JusticeRage",
             "repo": "Manalyze",
-            "stars": 1156,
+            "stars": 1161,
             "topics": [
               "analysis",
               "malware",
@@ -2163,12 +2164,33 @@
             "id": 279035005,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T17:04:44Z",
+            "last_commit": "2027-01-01T16:27:19Z",
             "open_issues": 16,
             "owner": "m417z",
             "repo": "winbindex",
-            "stars": 935,
-            "topics": []
+            "stars": 948,
+            "topics": [
+              "binary-analysis",
+              "binary-diffing",
+              "dataset",
+              "dll",
+              "exe",
+              "malware-analysis",
+              "patch-diffing",
+              "pdb",
+              "pe-format",
+              "reversing",
+              "security-research",
+              "symbol-server",
+              "virustotal",
+              "vulnerability-research",
+              "windows",
+              "windows-10",
+              "windows-11",
+              "windows-binaries",
+              "windows-internals",
+              "windows-update"
+            ]
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
         },
@@ -2184,11 +2206,11 @@
             "id": 140192103,
             "language": "C",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-08T19:38:39Z",
+            "last_commit": "2027-01-01T13:17:23Z",
             "open_issues": 2,
             "owner": "hasherezade",
             "repo": "mal_unpack",
-            "stars": 849,
+            "stars": 852,
             "topics": [
               "libpeconv",
               "malware-analysis",
@@ -2215,7 +2237,7 @@
             "open_issues": 21,
             "owner": "mentebinaria",
             "repo": "readpe",
-            "stars": 793,
+            "stars": 794,
             "topics": [
               "binary-analysis",
               "malware-analysis",
@@ -2240,10 +2262,10 @@
             "language": "Python",
             "license": "GPL-2.0",
             "last_commit": "2025-08-18T16:24:51Z",
-            "open_issues": 30,
+            "open_issues": 31,
             "owner": "unipacker",
             "repo": "unipacker",
-            "stars": 785,
+            "stars": 788,
             "topics": [
               "debugger",
               "dumper",
@@ -2276,7 +2298,7 @@
             "open_issues": 9,
             "owner": "hasherezade",
             "repo": "pe-bear-old",
-            "stars": 778,
+            "stars": 777,
             "topics": [
               "pe-analyzer",
               "pe-editor",
@@ -2364,7 +2386,7 @@
             "open_issues": 4,
             "owner": "malicialab",
             "repo": "avclass",
-            "stars": 492,
+            "stars": 491,
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
@@ -2432,7 +2454,7 @@
             "open_issues": 13,
             "owner": "pralab",
             "repo": "secml_malware",
-            "stars": 254,
+            "stars": 256,
             "topics": [
               "adversarial-machine-learning",
               "attack",
@@ -2481,7 +2503,7 @@
             "open_issues": 1,
             "owner": "CheckPointSW",
             "repo": "showstopper",
-            "stars": 227,
+            "stars": 226,
             "topics": [
               "anti-debug",
               "malware",
@@ -2588,8 +2610,8 @@
             "id": 336180501,
             "language": "YARA",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T21:09:43Z",
-            "open_issues": 11,
+            "last_commit": "2027-01-01T21:40:14Z",
+            "open_issues": 7,
             "owner": "packing-box",
             "repo": "docker-packing-box",
             "stars": 70,
@@ -2833,7 +2855,7 @@
             "id": 772642710,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-13T05:11:45Z",
+            "last_commit": "2026-12-03T23:58:46Z",
             "open_issues": 1,
             "owner": "packing-box",
             "repo": "packer-masking-tool",
@@ -2902,6 +2924,27 @@
         },
         {
           "node_type": "item",
+          "title": "XVolkolak",
+          "description": "Qt/CMake emulator-unpacker project with a GUI and a console application.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "XVolkolak an unpacker emulator",
+            "homepage": null,
+            "id": 1323200485,
+            "language": "C++",
+            "license": "MIT",
+            "last_commit": "2027-01-01T19:34:27Z",
+            "open_issues": 0,
+            "owner": "horsicq",
+            "repo": "XVolkolak",
+            "stars": 13,
+            "topics": []
+          },
+          "first_seen": "2026-10-10T20:32:29.996Z"
+        },
+        {
+          "node_type": "item",
           "title": "PackID",
           "description": "Packer identification multiplatform tool/library using the same database syntax as PEiD.",
           "children": [],
@@ -2920,27 +2963,6 @@
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
-        },
-        {
-          "node_type": "item",
-          "title": "XVolkolak",
-          "description": "Qt/CMake emulator-unpacker project with a GUI and a console application.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "XVolkolak an unpacker emulator",
-            "homepage": null,
-            "id": 1323200485,
-            "language": "C++",
-            "license": "MIT",
-            "last_commit": "2026-12-02T14:21:25Z",
-            "open_issues": 0,
-            "owner": "horsicq",
-            "repo": "XVolkolak",
-            "stars": 12,
-            "topics": []
-          },
-          "first_seen": "2026-10-10T20:32:29.996Z"
         },
         {
           "node_type": "item",
@@ -3017,7 +3039,7 @@
             "id": 565266619,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-10-27T00:35:24Z",
+            "last_commit": "2027-01-01T19:14:26Z",
             "open_issues": 0,
             "owner": "packing-box",
             "repo": "python-dsff",
@@ -3034,8 +3056,34 @@
         },
         {
           "node_type": "item",
+          "title": "MalSearch",
+          "description": "Library for getting samples from multiple malware databases.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Library for getting samples from multiple malware databases",
+            "homepage": null,
+            "id": 879455670,
+            "language": "Python",
+            "license": "GPL-3.0",
+            "last_commit": "2027-01-01T20:36:27Z",
+            "open_issues": 0,
+            "owner": "packing-box",
+            "repo": "python-malsearch",
+            "stars": 4,
+            "topics": [
+              "dataset-generation",
+              "malware-dataset",
+              "malware-samples",
+              "research-tool"
+            ]
+          },
+          "first_seen": "2027-01-01T22:40:01.999Z"
+        },
+        {
+          "node_type": "item",
           "title": "REMINDer",
-          "description": "Packing detection tool based on the entropy value of the entry point section and the WRITE attribute.",
+          "description": "Implementation of the packing detection heuristic from the paper \"Packed PE File Detection for Malware Forensics\" of Han et al.",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -3108,13 +3156,102 @@
             "topics": []
           },
           "first_seen": "2026-08-29T00:56:28.356Z"
+        },
+        {
+          "node_type": "item",
+          "title": "ExePlot",
+          "description": "Library for plotting executable samples supporting multiple formats.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Library for plotting executable samples supporting multiple formats",
+            "homepage": null,
+            "id": 910570883,
+            "language": "Python",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-26T01:02:51Z",
+            "open_issues": 0,
+            "owner": "packing-box",
+            "repo": "python-exeplot",
+            "stars": 1,
+            "topics": [
+              "binary-analysis",
+              "data-visualization",
+              "elf-format",
+              "executable-viewer",
+              "macho-format",
+              "pe-format",
+              "research-tool"
+            ]
+          },
+          "first_seen": "2027-01-01T22:40:01.999Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Pack-It-Easy!",
+          "description": "Custom extensible executable packer for experimenting with packing techniques.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Custom extensible executable packer for experimenting with packing techniques",
+            "homepage": null,
+            "id": 906936732,
+            "language": "C",
+            "license": null,
+            "last_commit": "2026-12-01T03:58:35Z",
+            "open_issues": 1,
+            "owner": "packing-box",
+            "repo": "packbin",
+            "stars": 1,
+            "topics": [
+              "evasion",
+              "executable-packing",
+              "obfuscation",
+              "static-detection-evasion",
+              "tool"
+            ]
+          },
+          "first_seen": "2027-01-01T22:40:01.999Z"
+        },
+        {
+          "node_type": "item",
+          "title": "BinStat",
+          "description": "Python implementation of the packing detection heuristic from the paper \"BinStat Tool for Recognition of Packed Executables\".",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Python implementation of the packing detection heuristic from the paper \"BinStat Tool for Recognition of Packed Executables\" of Jin et al.",
+            "homepage": null,
+            "id": 1439486550,
+            "language": "Python",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-02T22:14:01Z",
+            "open_issues": 0,
+            "owner": "packing-box",
+            "repo": "binstat",
+            "stars": 0,
+            "topics": [
+              "binary-analysis",
+              "executable-packing",
+              "malware-analysis",
+              "malware-packers",
+              "malware-research",
+              "packing-detection",
+              "pe-file",
+              "pe-files",
+              "pe-format",
+              "python",
+              "research-tools"
+            ]
+          },
+          "first_seen": "2027-01-01T22:40:01.999Z"
         }
       ],
       "title": ":wrench: Tools"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T14:23:22.355Z",
+    "last_updated": "2027-01-01T22:40:01.999Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources related to executable packing",
@@ -3122,11 +3259,11 @@
       "id": 432715698,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-11-29T08:32:20Z",
+      "last_commit": "2027-01-01T21:39:01Z",
       "open_issues": 0,
       "owner": "packing-box",
       "repo": "awesome-executable-packing",
-      "stars": 1649,
+      "stars": 1656,
       "topics": [
         "awesome",
         "awesome-list",
@@ -3144,7 +3281,7 @@
         "security"
       ]
     },
-    "original_repository_sha": "684eeb68fe1ba3b16ee5bb0dd2c01c5b0c8901b9",
+    "original_repository_sha": "8938017bd1f58fcf064673dc673e1f8ec02ca395",
     "enhanced_repository": "enhansome/enhansome-executable-packing",
     "enhanced_repository_description": null,
     "title": "Awesome Executable Packing with stars"
